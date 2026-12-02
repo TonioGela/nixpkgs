@@ -30595,6 +30595,12 @@
     githubId = 6740669;
     name = "Tom Smeets";
   };
+  toniogela = {
+    name = "Antonio Gelameris";
+    github = "TonioGela";
+    githubId = 41690956;
+  };
+
   tonybanters = {
     email = "tony@tonybtw.com";
     github = "tonybanters";
